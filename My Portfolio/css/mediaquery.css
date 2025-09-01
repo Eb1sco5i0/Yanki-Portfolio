@@ -1,0 +1,157 @@
+/* Nest Hub Max */
+@media screen and (max-width: 1280px) {
+    
+}
+/* Nest Hub */
+@media screen and (max-width: 1024px) {
+    #navbox2 li{
+        width: 33.3%;
+    }
+}
+/* Surface Pro 7 */
+@media screen and (max-width: 912px) {
+    #navbox2 li{
+        width: 33.3%;
+    }
+}
+/* For iPad Air */
+@media screen and (max-width: 820px) {
+    #navbox2 li{
+        width: 33.3%;
+    }
+}
+/* For iPad Mini */
+@media screen and (max-width: 768px) {
+    #navbox2 li{
+        width: 33.3%;
+    }
+}
+/* For Surface Duo */
+@media screen and (max-width: 540px) {
+    #hamburger{
+        display: flex;
+    }
+    #navbox1{
+        display: none;
+    }
+    #navbox2{
+        display: none;
+    }
+    #nav{
+        justify-content: space-between;
+    }
+    #logobox{
+        width: 28%;
+    }
+    #sec1_inner{
+        flex-direction: column;
+    }
+    #sec1box1{
+        width: 98%;
+    }
+    #sec1box2{
+        width: 98%;
+    }
+    #sec2_inner{
+        flex-direction: column;
+    }
+    #sec2box1{
+        width: 98%;
+    }
+    #sec2box2{
+        width: 98%;
+    }
+    #sec4_inner{
+        flex-direction: column;
+    }
+    #sec4box1{
+        width: 98%;
+    }
+    #sec4box2{
+        width: 98%;
+    }
+    .sec5boxul{
+        flex-direction: column;
+    }
+    #li2{
+        width: fit-content;
+    }
+    #li4{
+        width: fit-content;
+    }
+    #li6{
+        width: fit-content;
+    }
+    #tab{
+        flex-direction: column;
+    }
+    #tab12{
+        width: 98%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    #tab165{
+        width: 98%;
+    }
+    #foot_inner{
+        flex-direction: column;
+    }
+    #footbox1{
+        width: 98%;
+    }
+    #footbox2{
+        width: 98%;
+    }
+    .p1{
+        font-size: x-large;
+    }
+    
+}
+/* For iphone XR */
+@media screen and (max-width: 414px) {
+    
+}
+/* Galaxy Z Fold 5 */
+@media screen and (max-width: 412px) {
+    #logobox{
+        width: 38%;
+    }
+    .p1{
+        font-size: x-large;
+    }
+    #nav-mobile{
+        width: 45%;
+    }
+    #xIcon{
+        width: 40px;
+        height: 40px;
+    }
+    #sec1box1_color{
+        width: 60%;
+    }
+}
+/* Pixel 3 XL */
+@media screen and (max-width: 393px) {
+    
+}
+/* For iphone 12 Pro */
+@media screen and (max-width: 390px) {
+    
+}
+/*  */
+@media screen and (max-width: 375px) {
+    
+}
+
+@media screen and (max-width: 360px) {
+    
+}
+
+@media screen and (max-width: 320px) {
+    
+}
+
+@media screen and (max-width: 280px) {
+    
+}
